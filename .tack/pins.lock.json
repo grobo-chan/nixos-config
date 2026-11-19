@@ -8,7 +8,7 @@
     "helium": "https://github.com/imputnet/helium-linux/releases/download/{version}/helium-{version}-x86_64.AppImage",
     "hjem": "github:feel-co/hjem",
     "nixos-hardware": "github:NixOS/nixos-hardware",
-    "nixpkgs": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.xz",
+    "nixpkgs": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst",
     "noctalia": "github:noctalia-dev/Noctalia",
     "preservation": "github:nix-community/preservation",
     "sops-nix": "github:Mic92/sops-nix",
@@ -20,9 +20,13 @@
     "type": "github",
     "owner": "nadimkobeissi",
     "repo": "16iax10h-linux-sound-saga",
-    "rev": "113031db46e1781ad55a2eafbcb284c2d7df9830",
-    "narHash": "sha256-ZK6k6mpDXOglc9hPK460ylguXBRefkU17ESQfjWzBS4=",
-    "lastModified": 1792482800
+    "rev": "b665d49b814ecb2012c920cd012bdabfda1c2c51",
+    "narHash": "sha256-BfYYfgnSiv651iwR7/1SZEmfDxZoIJQ1vL4IwCXpjpw=",
+    "lastModified": 1794835561,
+    "archive": {
+      "hash": "sha256-a0Dx2bvZ+bds1zuKJ/RzKMpESAiAd9zkKT6blacs4PQ=",
+      "outHash": "sha256-oGTwJvGdILvHJvnfjT6D2SKbMfEJyIpgpzfH5inyrZk="
+    }
   },
   "delta-no-override-tilde-patch": {
     "type": "fixed",
@@ -62,75 +66,54 @@
   },
   "helium": {
     "type": "fixed",
-    "url": "https://github.com/imputnet/helium-linux/releases/download/0.21.2.1/helium-0.21.2.1-x86_64.AppImage",
-    "sha256": "sha256-IdP+SyvmN+uT/eogjWsG1/6feO6MF9gP/57SM3AsBmo=",
+    "url": "https://github.com/imputnet/helium-linux/releases/download/0.22.1.1/helium-0.22.1.1-x86_64.AppImage",
+    "sha256": "sha256-r0aE4ONRpoU03DNEOzadArw6wmM3NMl4SMinQ5vLs2c=",
     "unpack": "file",
-    "tag": "0.21.2.1",
-    "version": "0.21.2.1"
+    "tag": "0.22.1.1",
+    "version": "0.22.1.1"
   },
   "hjem": {
     "type": "github",
     "owner": "feel-co",
     "repo": "hjem",
-    "rev": "28cec3017cc94842f919f8f294c8b7136216b79b",
-    "narHash": "sha256-tttNqwFIXsClznNv3uEltACsfBm8xIDo9bPl+BHqYZc=",
-    "lastModified": 1794190356,
+    "rev": "2a28f37d253ea3866f85eabe482c68a84fc32ed5",
+    "narHash": "sha256-IjFbnKzAkaG+tiZxwpP5CfTYVNxKKYSMioLynWAaGd0=",
+    "lastModified": 1795054265,
     "archive": {
-      "hash": "sha256-qT7TzAZr69Em7SRO+KAVyKjA04z7nSWvT5DlfjEkgbs=",
-      "outHash": "sha256-KFJSm9cYvPkeHSnYpynD1fgyc3/N3kpwWmW7RbVZSgo="
+      "hash": "sha256-aoqYMS1rI9ugXoJu+CkrKKl1Ig4pPF9OgQmBWSINMCs=",
+      "outHash": "sha256-weSBiKlyep6go6mIiGAyP5/3BFZu8yREIqyGdfN5vsM="
     }
   },
   "nixos-hardware": {
     "type": "github",
     "owner": "NixOS",
     "repo": "nixos-hardware",
-    "rev": "919c16cf46a7acf9b44b2c2444bc39aa094eaa85",
-    "narHash": "sha256-jehPADpSIsWnyNHw/s44OHF9l6Y75QmW74sqO9cEe0A=",
-    "lastModified": 1794222723,
+    "rev": "33475966110df258f52d05ec4d4cd6394637cbb9",
+    "narHash": "sha256-glQAHvZGgBVjzGIWgIZYSf3X10gvtO2LPR4rtyP/Soc=",
+    "lastModified": 1795018746,
     "archive": {
-      "hash": "sha256-mascejlzUYZtNRpl99E0WxOTjyOuHFiHO9IkH6SBy5E=",
-      "outHash": "sha256-w5ceNLL188xD6u7QNZK/5SkZFRL76cwd4ZGIsvgwKXo="
+      "hash": "sha256-LtP24XaHrDgO70jgA+GSpkezZfqPRw/FPM5etfrUBT4=",
+      "outHash": "sha256-bZP+KvmLsVwRZWpstODSceo/bJIOBDk2wWPGGV8giv8="
     }
   },
   "nixpkgs": {
     "type": "tarball",
-    "url": "https://releases.nixos.org/nixos/unstable/nixos-26.11pre1113206.f4a03c008967/nixexprs.tar.xz?rev=f4a03c008967841f2a0b3cb7c436fc6fc31671f6&lastModified=1794042290",
-    "rev": "f4a03c008967841f2a0b3cb7c436fc6fc31671f6",
-    "narHash": "sha256-VZ8WvA9m3XN36juXyg/GwbDRU2OezOHJlXpJCXkccv0=",
-    "lastModified": 1794042290,
-    "patched": {
-      "path": "/nix/store/358k5ypxmadvadbahffjs839skjp9sdi-source",
-      "narHash": "sha256-rqa6seD4uQO44R3MZHupCZi8LC9fsjniWUnq/vt+hKQ=",
-      "lastModified": 1794042290,
-      "patches": [
-        {
-          "source": "https://github.com/NixOS/nixpkgs/pull/575468",
-          "url": "https://github.com/NixOS/nixpkgs/pull/575468",
-          "file": "patches/nixpkgs/pr-575468.patch",
-          "sha256": "b1f42938d5c404c23b210342ef33332005205d34794ae27cf09ba6d805c38ab8",
-          "head": "288945330387aef930af997b8f8a0d64e452606e"
-        },
-        {
-          "source": "https://github.com/NixOS/nixpkgs/pull/585282",
-          "url": "https://github.com/NixOS/nixpkgs/pull/585282",
-          "file": "patches/nixpkgs/pr-585282.patch",
-          "sha256": "5bf9269313853a6098df9888c80eea012278001f1055ffd78284986ebb1ad274",
-          "head": "c7d32bc90499a115398f2a68521962f6b32f143f"
-        }
-      ],
-      "diff": "eb1ebedd9fdacd1fb3dec629902bda54870cf824f4fe08e62ba3b6c30f556222"
-    }
+    "url": "https://releases.nixos.org/nixos/unstable/nixos-26.11pre1122823.04906337b6d5/nixexprs.tar.zst?rev=04906337b6d53e8bb0eaf0470ae9f070a4d4eb55&lastModified=1794890597",
+    "rev": "04906337b6d53e8bb0eaf0470ae9f070a4d4eb55",
+    "narHash": "sha256-vJoAj1xon3Mhfc8FZ5uBrPyZee9Eqa05gG/taXv6iZ8=",
+    "lastModified": 1794890597,
+    "archive": null
   },
   "noctalia": {
     "type": "github",
     "owner": "noctalia-dev",
     "repo": "Noctalia",
-    "rev": "ae0dc73381d7572310557e2e8e1085993ad96abc",
-    "narHash": "sha256-LqTsiB5jmjQyl+z2iHkKftcOcCYGgeeQ1ZnnZhPe/tc=",
-    "lastModified": 1794364650,
+    "rev": "d456755d3bb09be68be67582c5766fb96cb4a1a8",
+    "narHash": "sha256-HdIsS5cKWxdSlkKs9UwRZo9JL+JFQl8rHMXxo/cd/d0=",
+    "lastModified": 1795054984,
     "archive": {
-      "hash": "sha256-XXw2T2BdgwJO+uKLX9WD8/Wvpg8h+lRwGypMYJIHcW4=",
-      "outHash": "sha256-kXTStyKReJSwKpDEMQPOBF1RzVyL7nBVi0ZeR9Td/8M="
+      "hash": "sha256-Z7dFfOJ9ScOFO0WH4w2X6ErnxO6mAh1rpAXNnoTMYr4=",
+      "outHash": "sha256-RlMYTL7w0o5oSdLqIdJZwPaGC5YdKeep5XQgszrwgzc="
     }
   },
   "preservation": {
@@ -145,40 +128,40 @@
     "type": "github",
     "owner": "Mic92",
     "repo": "sops-nix",
-    "rev": "fe7b4228405aeac2ce7192c2049a6e2bc8637082",
-    "narHash": "sha256-Ivif/kuD68yEOKcZZG3zSwNMFUuIgzUgeJuzcHrQy+8=",
-    "lastModified": 1794261845,
+    "rev": "7c637afdccdf9bcf35c4a2d67b58a77c1fd843a4",
+    "narHash": "sha256-Y28AMB8lyKjASdJ0BVsR2AqR1cUsVuo8RVVpzHoECho=",
+    "lastModified": 1794866654,
     "archive": {
-      "hash": "sha256-UxsjYmQ5VRtq7FE/vQyr+lzZVDCpeCQ4VSpUNyOMtMY=",
-      "outHash": "sha256-t3qkhD9uLRU3oVCHMS+XO9/B+8pA9ITDi2DtvLyd4P8="
+      "hash": "sha256-9SJMsxdlhfo2hh63P7ySFtNDcELwx/hPi44HYjp6OWo=",
+      "outHash": "sha256-Jmdw5Y8q5fW9+Mb0lUCghUIRkz8PHnonuwspZ9NOwew="
     }
   },
   "tack": {
     "type": "github",
     "owner": "manic-systems",
     "repo": "tack",
-    "rev": "f59bc3e6679df14d402e40bf895cc2533bae4ca2",
-    "narHash": "sha256-ZK5sfTsvSo9VYEi8mAVtfu5FUFvMYoGMn6+CYzS1pPU=",
-    "lastModified": 1794242539
+    "rev": "1424edc27b6e6f6d4f216410e0a2cc1419d96cb7",
+    "narHash": "sha256-z7m16oDAtHsgbBX6gadOpa6pGPXNEahjwyzPC0pbLvM=",
+    "lastModified": 1795064133
   },
   "wrappers": {
     "type": "github",
     "owner": "nix-community",
     "repo": "nix-wrapper-modules",
-    "rev": "de1a7d3c71624460ab418198611c49970defbcc7",
-    "narHash": "sha256-UZB0RUCb35IzpsXWn1VN4509aY5wJfZ5/UdW0Mi6EDU=",
-    "lastModified": 1794344362,
+    "rev": "0e23367a94ea83bc678fb510984b369dae02bfd2",
+    "narHash": "sha256-+e+EBD7g4ErCYLjtndYDajwyZGn3P573S3y2fd90gKY=",
+    "lastModified": 1794870394,
     "archive": {
-      "hash": "sha256-liyYCQwtuVP1wcRSIZZgQOW9NYNy68UiLpwgF2S2DSE=",
-      "outHash": "sha256-JATun5B39GDmdqUotG5nGuRxuSlBOwz1OGyysPSEspw="
+      "hash": "sha256-CrKkdJuqLAYopFzNFAHrU7g5MDkBdUSOjhV6q3w8+Hs=",
+      "outHash": "sha256-rD6kPjPv9SRBSLz65OcaFoQvDiC71ls25TJjmtjusXI="
     }
   },
   "zen-browser": {
     "type": "fixed",
-    "url": "https://github.com/zen-browser/desktop/releases/download/1.24.1b/zen.linux-x86_64.tar.xz",
-    "sha256": "sha256-xZKjH+j6pd3+kdYkO1DDEH4YMcEkdTn+A8wE8P1cuc0=",
+    "url": "https://github.com/zen-browser/desktop/releases/download/1.24.3b/zen.linux-x86_64.tar.xz",
+    "sha256": "sha256-3eS05EACEowv8+/FYHTmccJO/+Vv0ZKrLu45clQeGi0=",
     "unpack": "tarball",
-    "tag": "1.24.1b",
-    "version": "1.24.1"
+    "tag": "1.24.3b",
+    "version": "1.24.3"
   }
 }
