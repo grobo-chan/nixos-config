@@ -56,65 +56,69 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "disko",
-    "rev": "1dd30c29c88d99ce295f15e27f93c49bc5fbae07",
-    "narHash": "sha256-h2BYMW4nTFpIqnMd8gwAPFmJAp/1wWLQ6vT0NfL5qt4=",
-    "lastModified": 1794328522,
+    "rev": "44761d4f745b95e037458a0e57133c5700c8e320",
+    "narHash": "sha256-D35n2Q2v1KrlF9LS/pFl8Z3EBMJW6qvPw5q4HMbXXLg=",
+    "lastModified": 1795168368,
     "archive": {
-      "hash": "sha256-OuyBx1GDlW3Cw/sWKcj4bUo+zam9e2g0fKy7epejuYE=",
-      "outHash": "sha256-Wob1z/2U5tH6+NGQTEWhQ3SBbrDTiTdfBrDw0AuRgCY="
-    }
+      "hash": "sha256-L8YXpBCZsS7VUL/NMT7BAXhS3OdaDM4saJ8MQ68Ge3U=",
+      "outHash": "sha256-BX+OmWBSmCbomfiMqpOwp16CLs3RlBEfv0o9vJKgAR0="
+    },
+    "public": true
   },
   "helium": {
     "type": "fixed",
-    "url": "https://github.com/imputnet/helium-linux/releases/download/0.22.1.1/helium-0.22.1.1-x86_64.AppImage",
-    "sha256": "sha256-r0aE4ONRpoU03DNEOzadArw6wmM3NMl4SMinQ5vLs2c=",
+    "url": "https://github.com/imputnet/helium-linux/releases/download/0.22.5.1/helium-0.22.5.1-x86_64.AppImage",
+    "sha256": "sha256-l1vGVHSlvx1BDDa50OkUEjy+ZgkwQ8Ho213IaNNiOVU=",
     "unpack": "file",
-    "tag": "0.22.1.1",
-    "version": "0.22.1.1"
+    "tag": "0.22.5.1",
+    "version": "0.22.5.1"
   },
   "hjem": {
     "type": "github",
     "owner": "feel-co",
     "repo": "hjem",
-    "rev": "2a28f37d253ea3866f85eabe482c68a84fc32ed5",
-    "narHash": "sha256-IjFbnKzAkaG+tiZxwpP5CfTYVNxKKYSMioLynWAaGd0=",
-    "lastModified": 1795054265,
+    "rev": "414dbed9d65167f7a062d6292fe24eaf3f359ac7",
+    "narHash": "sha256-m0Dmp18AtrsD+X4HXRQ/jfEU7jg89P+7kjUf+Raz0t0=",
+    "lastModified": 1795415752,
     "archive": {
-      "hash": "sha256-aoqYMS1rI9ugXoJu+CkrKKl1Ig4pPF9OgQmBWSINMCs=",
-      "outHash": "sha256-weSBiKlyep6go6mIiGAyP5/3BFZu8yREIqyGdfN5vsM="
-    }
+      "hash": "sha256-CwYM5T6FcPtBQeFHU7Fvy+ztmneP9CFmaLY1gNirds8=",
+      "outHash": "sha256-6XFTh/RQklke96eyGnjEMU/raim45GlUTpsaBhPxUKA="
+    },
+    "public": true
   },
   "nixos-hardware": {
     "type": "github",
     "owner": "NixOS",
     "repo": "nixos-hardware",
-    "rev": "33475966110df258f52d05ec4d4cd6394637cbb9",
-    "narHash": "sha256-glQAHvZGgBVjzGIWgIZYSf3X10gvtO2LPR4rtyP/Soc=",
-    "lastModified": 1795018746,
+    "rev": "97a30ee0974b815496bec7b136af6b945bd65aef",
+    "narHash": "sha256-0mlYwyAv7lUDD6HBgPMqBXjMcIfIZBsLryNnkspeIGs=",
+    "lastModified": 1795549782,
     "archive": {
-      "hash": "sha256-LtP24XaHrDgO70jgA+GSpkezZfqPRw/FPM5etfrUBT4=",
-      "outHash": "sha256-bZP+KvmLsVwRZWpstODSceo/bJIOBDk2wWPGGV8giv8="
-    }
+      "hash": "sha256-EQ1I35jKVufG54oPkVAP9pT6qldajDItzf65g8rlY4w=",
+      "outHash": "sha256-wt1lmoOzIrOZhFBngxN71aUHusH2DAhfznSQja1BvYo="
+    },
+    "public": true
   },
   "nixpkgs": {
     "type": "tarball",
-    "url": "https://releases.nixos.org/nixos/unstable/nixos-26.11pre1122823.04906337b6d5/nixexprs.tar.zst?rev=04906337b6d53e8bb0eaf0470ae9f070a4d4eb55&lastModified=1794890597",
-    "rev": "04906337b6d53e8bb0eaf0470ae9f070a4d4eb55",
-    "narHash": "sha256-vJoAj1xon3Mhfc8FZ5uBrPyZee9Eqa05gG/taXv6iZ8=",
-    "lastModified": 1794890597,
+    "url": "https://releases.nixos.org/nixos/unstable/nixos-26.11pre1125864.2786a2a72088/nixexprs.tar.zst?lastModified=1795234589&rev=2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
+    "rev": "2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
+    "narHash": "sha256-pAEASBc6wof0S58XcSEdZoQ2iFQDkCnZwH+wFLrkd1Q=",
+    "lastModified": 1795234589,
     "archive": null
   },
   "noctalia": {
     "type": "github",
     "owner": "noctalia-dev",
     "repo": "Noctalia",
-    "rev": "d456755d3bb09be68be67582c5766fb96cb4a1a8",
-    "narHash": "sha256-HdIsS5cKWxdSlkKs9UwRZo9JL+JFQl8rHMXxo/cd/d0=",
-    "lastModified": 1795054984,
+    "rev": "b7e90676fed15a8930c2ae74c497689dc14c4e73",
+    "narHash": "sha256-TuoYmAiNWFg5morOREQ1AO/xXMpgqrK4Ibs2pOpO4sA=",
+    "lastModified": 1795653189,
     "archive": {
-      "hash": "sha256-Z7dFfOJ9ScOFO0WH4w2X6ErnxO6mAh1rpAXNnoTMYr4=",
-      "outHash": "sha256-RlMYTL7w0o5oSdLqIdJZwPaGC5YdKeep5XQgszrwgzc="
-    }
+      "hash": "sha256-QmEGjItmeyCm6Aj6VfTJmM6idKt/qwgv5SxWRJIafec=",
+      "outHash": "sha256-8P6sjv7uskYBC6b3rIxTPPGnHz5NrnzrhvOuHyRkvJQ="
+    },
+    "public": true
   },
   "preservation": {
     "type": "github",
@@ -128,33 +132,36 @@
     "type": "github",
     "owner": "Mic92",
     "repo": "sops-nix",
-    "rev": "7c637afdccdf9bcf35c4a2d67b58a77c1fd843a4",
-    "narHash": "sha256-Y28AMB8lyKjASdJ0BVsR2AqR1cUsVuo8RVVpzHoECho=",
-    "lastModified": 1794866654,
+    "rev": "d5abe5e53200ad48254e8e6bd95e6cef94e66577",
+    "narHash": "sha256-2p8/wnENYHU2Z79Ir/rpq+V1sMI9mSD6xGAlvlbVBUY=",
+    "lastModified": 1795471345,
     "archive": {
-      "hash": "sha256-9SJMsxdlhfo2hh63P7ySFtNDcELwx/hPi44HYjp6OWo=",
-      "outHash": "sha256-Jmdw5Y8q5fW9+Mb0lUCghUIRkz8PHnonuwspZ9NOwew="
-    }
+      "hash": "sha256-2ZI5+AqWi91tCzKiV3/k3Qi0nMIqzdA9eo1+bbo5kbk=",
+      "outHash": "sha256-+fngyYnMclvFoWYk4p1brXTSnEyGciBHqK+3daLR5ZY="
+    },
+    "public": true
   },
   "tack": {
     "type": "github",
     "owner": "manic-systems",
     "repo": "tack",
-    "rev": "1424edc27b6e6f6d4f216410e0a2cc1419d96cb7",
-    "narHash": "sha256-z7m16oDAtHsgbBX6gadOpa6pGPXNEahjwyzPC0pbLvM=",
-    "lastModified": 1795064133
+    "rev": "147cec2879505729dbcf2d8ff9848be19b6f7094",
+    "narHash": "sha256-qGjfI0mOgZ1WXjocPeDCL0WqjWy2v0/VyMgYqwfmf6k=",
+    "lastModified": 1795654496,
+    "public": true
   },
   "wrappers": {
     "type": "github",
     "owner": "nix-community",
     "repo": "nix-wrapper-modules",
-    "rev": "0e23367a94ea83bc678fb510984b369dae02bfd2",
-    "narHash": "sha256-+e+EBD7g4ErCYLjtndYDajwyZGn3P573S3y2fd90gKY=",
-    "lastModified": 1794870394,
+    "rev": "dd4d2130b3e1df56837b11a9be025fcd2774030c",
+    "narHash": "sha256-F6ZSjFLSS6F3vv71/fIr7PLxQQZHuEcCIVBYDfIis2I=",
+    "lastModified": 1795484136,
     "archive": {
-      "hash": "sha256-CrKkdJuqLAYopFzNFAHrU7g5MDkBdUSOjhV6q3w8+Hs=",
-      "outHash": "sha256-rD6kPjPv9SRBSLz65OcaFoQvDiC71ls25TJjmtjusXI="
-    }
+      "hash": "sha256-PlMpfxxsPchboudifMOeOUF+z+8p+0CWNdGCaY/HdMg=",
+      "outHash": "sha256-95C6X42JVgzerosrcQdryD1Qv6cYbP6UBFys0dMe50w="
+    },
+    "public": true
   },
   "zen-browser": {
     "type": "fixed",

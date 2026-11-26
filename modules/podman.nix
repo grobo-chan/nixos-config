@@ -18,7 +18,7 @@
         ];
       };
 
-      storage.settings = {
+      storage.rootless.settings = {
         storage = {
           driver = "btrfs";
           graphroot = "/var/lib/containers/storage";
@@ -32,6 +32,7 @@
     dive
     podman-desktop
     podman-compose
+    distrobox
   ];
 
   persistance.user.cache.directories = [".local/share/containers"];

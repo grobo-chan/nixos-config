@@ -29,6 +29,12 @@
   #     };
   # });
 
+  boot.supportedFilesystems = ["ntfs"];
+  fileSystems."/mnt/windows-disk" = {
+    device = "/dev/disk/by-uuid/7A5E707F5E70364B";
+    fsType = "ntfs3";
+  };
+
   boot.kernelPackages = pkgs.linuxPackages_latest;
 
   nixpkgs.hostPlatform = lib.mkDefault "x86_64-linux";
