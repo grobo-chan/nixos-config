@@ -11,6 +11,7 @@
     git
     media
     vnstat
+    wireguard
     keepassxc
     syncthing
 
